@@ -101,6 +101,8 @@ void deposit_money()
     fprintf(ptr, "Rs%d had been deposited to your account\n", dip_amt);
     fprintf(ptr, "Date/time of transaction %s\n", ctime(&tm));
     count++;
+    fclose(ptr);
+    printf("Press any key...\n");
     getch();
 }
 void withdraw_money()
